@@ -172,5 +172,10 @@ MonoBehaviour:
   maxHeight: 0.7
   margin: 0.01
   backgroundColor: {r: 0.06, g: 0.08, b: 0.14, a: 0.8784314}
-  borderColor: {r: 0.55, g: 0.75, b: 1, a: 0.8784314}
-  borderPixels: 4
+  frameSprite: {fileID: -6333676842082831950, guid: c48c7a52a713b9b44950dbc36866da9d, type: 3}
+  frameScreenArea:
+    serializedVersion: 2
+    x: 0.0775
+    y: 0.1247
+    width: 0.8555
+    height: 0.7274
